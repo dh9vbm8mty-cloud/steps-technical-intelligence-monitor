@@ -93,6 +93,7 @@
     "doi:10.1680/tran.2005.158.2.115": "a619be8e638e3827",
     "doi:10.17265/1934-7359/2016.01.004": "09c44a5e7aa11cbd",
     "doi:10.21122/1029-7448-2019-62-6-536-546": "6dcd03a74b89589b",
+    "doi:10.21203/rs.3.rs-7457711/v1": "600fadc8c9c6b394",
     "doi:10.2139/ssrn.5004444": "7127c3b54fe00d0a",
     "doi:10.2208/journalip.16.443": "edae3599c08af4cc",
     "doi:10.2208/journalpe.6.29": "eb9952bb642f8cb4",
@@ -253,6 +254,7 @@
     "title:thermal characteristics of a conductive cement based composite for a snow melting heated pavement system": "abfc85e5176fe8ca",
     "title:thermal field and high temperature performance of epoxy resin system steel bridge deck pavement": "3bdbe1bcf4662087",
     "title:thermal performance of a layered asphalt pavement system for snow melting": "2474549f3d1afc0a",
+    "title:thermo rheological characterization and performance evaluation of sustainable tio2 modified hot mix asphalt hma formulations for urban pavement infrastructure": "600fadc8c9c6b394",
     "title:transient thermal behavior of hot mix asphalt pavement": "f4b00fba83b4c973",
     "title:unidirectional heat transfer asphalt pavement for mitigating the urban heat island effect": "c1603506e364878d",
     "title:unilateral heat transfer asphalt pavement for permafrost protection": "50cdafd115f7a6ef",
@@ -369,6 +371,7 @@
     "url:https://www.semanticscholar.org/paper/0d7d75a25753508c43fe35a911e1354260e4c891": "29b54f0656b462a3",
     "url:https://www.semanticscholar.org/paper/1aa82f3506cb44c83caf859761e94eab868ed31b": "3aef000fb8fcdd0f",
     "url:https://www.semanticscholar.org/paper/22b375b850c56bb6670ce38ff2f53c74c3e2b1c4": "de6a213793f14261",
+    "url:https://www.semanticscholar.org/paper/249dfcc6f0ec42d55912aa2cbebc0037f90e5204": "600fadc8c9c6b394",
     "url:https://www.semanticscholar.org/paper/268235ed761c9b149aa2ee5b56967c01961cfa9a": "e3d493f388d5ee13",
     "url:https://www.semanticscholar.org/paper/270317ced67f11aa230c33cb1d49ae80d779733d": "9c91e7a67a18981d",
     "url:https://www.semanticscholar.org/paper/36f7b736aea75f9c1e084af915708a8224d8f1fc": "2130b53f2f66c04e",
@@ -421,7 +424,7 @@
       ],
       "canonical_url": "https://openalex.org/W601848138",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "00ed7d267463b449",
       "engineering_relevance_tags": [
         "surface temperature",
@@ -432,7 +435,7 @@
       "human_review_required": true,
       "internal_id": "4aeca82b18c72ab4",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "innovative thermochromic asphalt binder for pavement thermal management characterization and computational simulation",
       "organization": null,
@@ -1402,7 +1405,7 @@
           "https://openalex.org/W2263604647",
           "https://openalex.org/W628386932"
         ],
-        "relevance_score": 117.34439,
+        "relevance_score": 117.52284,
         "reviewed_by_count": 0,
         "study_designs": [],
         "sustainable_development_goals": [],
@@ -1564,7 +1567,7 @@
       ],
       "canonical_url": "https://doi.org/10.1016/j.uclim.2023.101667",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "0211505f3a4786a1",
       "engineering_relevance_tags": [
         "environmental / climatic conditions"
@@ -1572,7 +1575,7 @@
       "human_review_required": false,
       "internal_id": "0211505f3a4786a1",
       "item_type": "Review Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "review on thermal behavior of cool pavements",
       "organization": null,
@@ -2619,7 +2622,7 @@
           "https://openalex.org/W4413112733",
           "https://openalex.org/W3175776770"
         ],
-        "relevance_score": 106.364784,
+        "relevance_score": 106.296974,
         "reviewed_by_count": 0,
         "study_designs": [],
         "sustainable_development_goals": [
@@ -2714,7 +2717,7 @@
       ],
       "canonical_url": "https://doi.org/10.17265/1934-7359/2016.01.004",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "09c44a5e7aa11cbd",
       "engineering_relevance_tags": [
         "surface temperature"
@@ -2722,7 +2725,7 @@
       "human_review_required": false,
       "internal_id": "09c44a5e7aa11cbd",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "control of pavement surface temperature rise using recycled materials",
       "organization": null,
@@ -2880,7 +2883,7 @@
             "URL": "http://www.davidpublisher.org/index.php/Home/Article/index?id=24258.html"
           }
         },
-        "score": 19.783789,
+        "score": 19.787285,
         "short-container-title": [
           "JCEA"
         ],
@@ -2993,13 +2996,13 @@
       ],
       "canonical_url": "https://doi.org/10.1109/energytech.2012.6304703",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "0f3658917e4fdafb",
       "engineering_relevance_tags": [],
       "human_review_required": false,
       "internal_id": "0f3658917e4fdafb",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "system design to harvest thermal energy across pavement structure",
       "organization": null,
@@ -3183,7 +3186,7 @@
             "URL": "http://ieeexplore.ieee.org/document/6304703/"
           }
         },
-        "score": 19.527271,
+        "score": 19.524508,
         "source": "Crossref",
         "title": [
           "System design to harvest thermal energy across pavement structure"
@@ -3212,7 +3215,7 @@
       ],
       "canonical_url": "https://doi.org/10.1016/j.rser.2013.05.047",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "1036016a9c848e9e",
       "engineering_relevance_tags": [
         "urban heat mitigation"
@@ -3220,7 +3223,7 @@
       "human_review_required": false,
       "internal_id": "1036016a9c848e9e",
       "item_type": "Review Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "using cool pavements as a mitigation strategy to fight urban heat island a review of the actual developments",
       "organization": null,
@@ -3297,7 +3300,7 @@
           "value": 0.904
         },
         "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W1964022499",
-        "cited_by_count": 1072,
+        "cited_by_count": 1074,
         "cited_by_percentile_year": {
           "max": 100,
           "min": 99
@@ -3398,7 +3401,7 @@
         "countries_distinct_count": 1,
         "counts_by_year": [
           {
-            "cited_by_count": 123,
+            "cited_by_count": 124,
             "year": 2026
           },
           {
@@ -3414,7 +3417,7 @@
             "year": 2023
           },
           {
-            "cited_by_count": 103,
+            "cited_by_count": 104,
             "year": 2022
           },
           {
@@ -3458,7 +3461,7 @@
         "display_name": "Using cool pavements as a mitigation strategy to fight urban heat island\u2014A review of the actual developments",
         "doi": "https://doi.org/10.1016/j.rser.2013.05.047",
         "funders": [],
-        "fwci": 2.4407,
+        "fwci": 2.4335,
         "has_content": {
           "grobid_xml": false,
           "pdf": false
@@ -3855,7 +3858,7 @@
           "https://openalex.org/W4292541648",
           "https://openalex.org/W4415302305"
         ],
-        "relevance_score": 105.09081,
+        "relevance_score": 105.74403,
         "reviewed_by_count": 0,
         "study_designs": [],
         "sustainable_development_goals": [
@@ -3925,7 +3928,7 @@
           }
         ],
         "type": "review",
-        "updated_date": "2026-12-05T11:01:43.913822"
+        "updated_date": "2026-12-07T08:38:52.554165"
       },
       "relevance": "Medium",
       "source_confidence": "High for bibliographic discovery; engineering claims require human review",
@@ -3952,7 +3955,7 @@
       ],
       "canonical_url": "https://doi.org/10.1201/9780429457791-130",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "1041a24906d04357",
       "engineering_relevance_tags": [
         "thermal performance",
@@ -3963,7 +3966,7 @@
       "human_review_required": false,
       "internal_id": "1041a24906d04357",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "thermal analysis of hydronic asphalt pavement systems",
       "organization": null,
@@ -4612,8 +4615,7 @@
           {
             "display_name": "Advances in Materials and Pavement Performance Prediction",
             "id": "https://openalex.org/W4289752888",
-            "link_type": "volume",
-            "relationship": "volume"
+            "link_type": "subwork"
           }
         ],
         "primary_location": {
@@ -4691,7 +4693,7 @@
           "https://openalex.org/W2971571059",
           "https://openalex.org/W2763342483"
         ],
-        "relevance_score": 78.673515,
+        "relevance_score": 78.53967,
         "reviewed_by_count": 0,
         "study_designs": [],
         "sustainable_development_goals": [
@@ -4766,7 +4768,7 @@
           }
         ],
         "type": "book-chapter",
-        "updated_date": "2026-11-14T11:04:58.165337"
+        "updated_date": "2026-12-07T08:38:52.554165"
       },
       "relevance": "Medium",
       "source_confidence": "High for bibliographic discovery; engineering claims require human review",
@@ -4860,7 +4862,7 @@
       ],
       "canonical_url": "https://doi.org/10.1016/j.energy.2025.137383",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "159b4b01eec1f009",
       "engineering_relevance_tags": [
         "alternative technology"
@@ -4868,7 +4870,7 @@
       "human_review_required": false,
       "internal_id": "159b4b01eec1f009",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "solar to heat conversion control of pavement through thermochromic coating integration of thermal management and visual temperature indication",
       "organization": null,
@@ -5716,7 +5718,7 @@
           "https://openalex.org/W7155012921",
           "https://openalex.org/W4403095983"
         ],
-        "relevance_score": 75.35081,
+        "relevance_score": 76.30138,
         "reviewed_by_count": 0,
         "study_designs": [],
         "sustainable_development_goals": [
@@ -7534,7 +7536,7 @@
       ],
       "canonical_url": "https://doi.org/10.3141/2293-15",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "1cfdfe0b2e0cceb5",
       "engineering_relevance_tags": [
         "surface temperature",
@@ -7544,7 +7546,7 @@
       "human_review_required": false,
       "internal_id": "1cfdfe0b2e0cceb5",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "porous asphalt pavement temperature effects for urban heat island analysis",
       "organization": null,
@@ -7917,7 +7919,7 @@
             "URL": "https://journals.sagepub.com/doi/10.3141/2293-15"
           }
         },
-        "score": 28.236612,
+        "score": 28.243755,
         "short-container-title": [
           "Transportation Research Record: Journal of the Transportation Research Board"
         ],
@@ -7951,7 +7953,7 @@
       ],
       "canonical_url": "https://doi.org/10.1016/j.rser.2015.07.177",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "1d07f11a6af4faa3",
       "engineering_relevance_tags": [
         "urban heat mitigation"
@@ -7959,7 +7961,7 @@
       "human_review_required": false,
       "internal_id": "1d07f11a6af4faa3",
       "item_type": "Review Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "a review on the development of cool pavements to mitigate urban heat island effect",
       "organization": null,
@@ -8041,7 +8043,7 @@
           "value": 0.80748663
         },
         "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2194360737",
-        "cited_by_count": 663,
+        "cited_by_count": 664,
         "cited_by_percentile_year": {
           "max": 100,
           "min": 99
@@ -8172,7 +8174,7 @@
             "year": 2023
           },
           {
-            "cited_by_count": 69,
+            "cited_by_count": 70,
             "year": 2022
           },
           {
@@ -8219,7 +8221,7 @@
             "ror": null
           }
         ],
-        "fwci": 1.6423,
+        "fwci": 1.6407,
         "has_content": {
           "grobid_xml": false,
           "pdf": false
@@ -8624,7 +8626,7 @@
           "https://openalex.org/W3175776770",
           "https://openalex.org/W7127252320"
         ],
-        "relevance_score": 144.04839,
+        "relevance_score": 144.78578,
         "reviewed_by_count": 0,
         "study_designs": [],
         "sustainable_development_goals": [
@@ -8694,7 +8696,7 @@
           }
         ],
         "type": "review",
-        "updated_date": "2026-12-06T13:09:03.798945"
+        "updated_date": "2026-12-07T08:38:52.554165"
       },
       "relevance": "Medium",
       "source_confidence": "High for bibliographic discovery; engineering claims require human review",
@@ -8719,7 +8721,7 @@
       ],
       "canonical_url": "https://doi.org/10.1061/41114(371)404",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "1d3294073f216148",
       "engineering_relevance_tags": [
         "thermal performance",
@@ -8728,7 +8730,7 @@
       "human_review_required": false,
       "internal_id": "1d3294073f216148",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "stormwater temperature mitigation beneath porous pavements",
       "organization": null,
@@ -9731,7 +9733,7 @@
         "citation_normalized_percentile": {
           "is_in_top_10_percent": true,
           "is_in_top_1_percent": false,
-          "value": 0.93061416
+          "value": 0.93036796
         },
         "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2032719984",
         "cited_by_count": 10,
@@ -9925,7 +9927,7 @@
         "display_name": "Stormwater Temperature Mitigation Beneath Porous Pavements",
         "doi": "https://doi.org/10.1061/41114(371)404",
         "funders": [],
-        "fwci": 5.0279,
+        "fwci": 5.0312,
         "has_content": {
           "grobid_xml": false,
           "pdf": false
@@ -10053,8 +10055,7 @@
           {
             "display_name": "World Environmental and Water Resources Congress 2010",
             "id": "https://openalex.org/W3022095342",
-            "link_type": "volume",
-            "relationship": "volume"
+            "link_type": "subwork"
           }
         ],
         "primary_location": {
@@ -10131,7 +10132,7 @@
           "https://openalex.org/W1987003536",
           "https://openalex.org/W2315419262"
         ],
-        "relevance_score": 89.31395,
+        "relevance_score": 88.94889,
         "reviewed_by_count": 0,
         "study_designs": [],
         "sustainable_development_goals": [
@@ -10196,7 +10197,7 @@
           }
         ],
         "type": "conference-paper",
-        "updated_date": "2026-11-25T09:40:18.809321"
+        "updated_date": "2026-12-07T08:38:52.554165"
       },
       "relevance": "Medium",
       "source_confidence": "High for bibliographic discovery; engineering claims require human review",
@@ -10224,7 +10225,7 @@
       ],
       "canonical_url": "https://doi.org/10.1016/j.est.2024.110638",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "1d603600d30e5774",
       "engineering_relevance_tags": [
         "thermal performance",
@@ -10233,7 +10234,7 @@
       "human_review_required": false,
       "internal_id": "1d603600d30e5774",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "oriented heat induction of phase change asphalt pavement for improving heat transfer efficiency",
       "organization": null,
@@ -11038,7 +11039,7 @@
             "URL": "https://linkinghub.elsevier.com/retrieve/pii/S2352152X24002226"
           }
         },
-        "score": 20.65146,
+        "score": 20.653461,
         "short-container-title": [
           "Journal of Energy Storage"
         ],
@@ -12743,7 +12744,7 @@
       ],
       "canonical_url": "https://doi.org/10.1016/j.coldregions.2021.103419",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "2474549f3d1afc0a",
       "engineering_relevance_tags": [
         "thermal performance"
@@ -12751,7 +12752,7 @@
       "human_review_required": false,
       "internal_id": "908d7b847f8795e3",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "thermal performance of a layered asphalt pavement system for snow melting",
       "organization": null,
@@ -13378,7 +13379,7 @@
           "https://openalex.org/W2356522288",
           "https://openalex.org/W4416013228"
         ],
-        "relevance_score": 76.85708,
+        "relevance_score": 77.335846,
         "reviewed_by_count": 0,
         "study_designs": [],
         "sustainable_development_goals": [
@@ -13480,7 +13481,7 @@
       ],
       "canonical_url": "https://doi.org/10.4028/www.scientific.net/amr.168-170.859",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "2609023e34f4358f",
       "engineering_relevance_tags": [
         "thermal performance",
@@ -13490,7 +13491,7 @@
       "human_review_required": true,
       "internal_id": "2609023e34f4358f",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "analysis of high permeable concrete pavement heat transfer mechanism",
       "organization": null,
@@ -13748,7 +13749,7 @@
             "URL": "https://www.scientific.net/AMR.168-170.859"
           }
         },
-        "score": 21.407724,
+        "score": 21.435106,
         "short-container-title": [
           "AMR"
         ],
@@ -14484,7 +14485,7 @@
       ],
       "canonical_url": "https://doi.org/10.1016/j.proeng.2015.07.141",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "27c95f44e2222988",
       "engineering_relevance_tags": [
         "durability"
@@ -14492,7 +14493,7 @@
       "human_review_required": false,
       "internal_id": "27c95f44e2222988",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "mitigation of low temperature cracking in asphalt pavement by selection of material stiffness",
       "organization": null,
@@ -14801,7 +14802,7 @@
             "URL": "https://linkinghub.elsevier.com/retrieve/pii/S1877705815013909"
           }
         },
-        "score": 19.776152,
+        "score": 19.776842,
         "short-container-title": [
           "Procedia Engineering"
         ],
@@ -14844,7 +14845,7 @@
       ],
       "canonical_url": "https://doi.org/10.3390/coatings13010035",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "287857b882fe33b8",
       "engineering_relevance_tags": [
         "pumping / energy consumption",
@@ -14855,7 +14856,7 @@
       "human_review_required": false,
       "internal_id": "287857b882fe33b8",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "mitigation of urban heat island effects by thermochromic asphalt pavement",
       "organization": null,
@@ -15842,7 +15843,7 @@
             "URL": "https://www.mdpi.com/2079-6412/13/1/35"
           }
         },
-        "score": 28.604797,
+        "score": 28.573181,
         "short-container-title": [
           "Coatings"
         ],
@@ -16053,7 +16054,7 @@
       ],
       "canonical_url": "https://doi.org/10.1201/9781315643274-140",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "326e00fdf1d4addc",
       "engineering_relevance_tags": [
         "surface temperature",
@@ -16062,7 +16063,7 @@
       "human_review_required": false,
       "internal_id": "326e00fdf1d4addc",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "mitigation of asphalt pavement temperatures by means of natural air convection",
       "organization": null,
@@ -16689,8 +16690,7 @@
           {
             "display_name": "Functional Pavement Design",
             "id": "https://openalex.org/W2889281085",
-            "link_type": "volume",
-            "relationship": "volume"
+            "link_type": "subwork"
           }
         ],
         "primary_location": {
@@ -16768,7 +16768,7 @@
           "https://openalex.org/W3202589441",
           "https://openalex.org/W2060316969"
         ],
-        "relevance_score": 79.04411,
+        "relevance_score": 79.50046,
         "reviewed_by_count": 0,
         "study_designs": [],
         "sustainable_development_goals": [
@@ -16838,7 +16838,7 @@
           }
         ],
         "type": "book-chapter",
-        "updated_date": "2026-11-18T13:11:19.462570"
+        "updated_date": "2026-12-07T08:38:52.554165"
       },
       "relevance": "Medium",
       "source_confidence": "High for bibliographic discovery; engineering claims require human review",
@@ -17027,7 +17027,7 @@
       ],
       "canonical_url": "https://doi.org/10.4028/www.scientific.net/msf.724.147",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "3509b1981c0c57bd",
       "engineering_relevance_tags": [
         "surface temperature",
@@ -17037,7 +17037,7 @@
       "human_review_required": false,
       "internal_id": "3509b1981c0c57bd",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "reduction effects of urban heat island by water retentive pavement",
       "organization": null,
@@ -17286,7 +17286,7 @@
             "URL": "https://www.scientific.net/MSF.724.147"
           }
         },
-        "score": 28.194078,
+        "score": 28.19481,
         "short-container-title": [
           "MSF"
         ],
@@ -18448,7 +18448,7 @@
       ],
       "canonical_url": "https://doi.org/10.3390/buildings15030504",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "3aef000fb8fcdd0f",
       "engineering_relevance_tags": [
         "surface temperature",
@@ -18458,7 +18458,7 @@
       "human_review_required": false,
       "internal_id": "0a304534d5b392b0",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "urban sustainability through pavement technologies reducing urban heat islands with cool pavements",
       "organization": null,
@@ -19787,7 +19787,7 @@
           "https://openalex.org/W1964022499",
           "https://openalex.org/W4372194370"
         ],
-        "relevance_score": 110.31627,
+        "relevance_score": 110.540504,
         "reviewed_by_count": 0,
         "study_designs": [],
         "sustainable_development_goals": [
@@ -20070,7 +20070,7 @@
       ],
       "canonical_url": "https://doi.org/10.3130/aije.71.51_1",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "3f28c562b8ff4a8e",
       "engineering_relevance_tags": [
         "alternative technology"
@@ -20078,7 +20078,7 @@
       "human_review_required": false,
       "internal_id": "3f28c562b8ff4a8e",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "an experiment on the fundamental performance of an evaporative cooling pavement system during summer development of an evaporative cooling pavement system and cooling effect simulation model for urban thermal environment part 1",
       "organization": null,
@@ -20331,7 +20331,7 @@
             "URL": "https://www.jstage.jst.go.jp/article/aije/71/600/71_KJ00004359425/_article/-char/ja/"
           }
         },
-        "score": 18.810112,
+        "score": 18.81282,
         "short-container-title": [
           "Journal of Environmental Engineering (Transactions of AIJ)",
           "Journal of Environmental Engineering",
@@ -20371,7 +20371,7 @@
       ],
       "canonical_url": "https://doi.org/10.1016/j.conbuildmat.2022.129350",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "3f5f9b5bd0861ad8",
       "engineering_relevance_tags": [
         "thermal performance",
@@ -20381,7 +20381,7 @@
       "human_review_required": true,
       "internal_id": "3f5f9b5bd0861ad8",
       "item_type": "Review Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "a review on the heat transfer in asphalt pavements and urban heat island mitigation methods",
       "organization": null,
@@ -20562,7 +20562,7 @@
           "value": 0.78254649
         },
         "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4308155830",
-        "cited_by_count": 129,
+        "cited_by_count": 130,
         "cited_by_percentile_year": {
           "max": 99,
           "min": 98
@@ -20733,7 +20733,7 @@
         "countries_distinct_count": 1,
         "counts_by_year": [
           {
-            "cited_by_count": 31,
+            "cited_by_count": 32,
             "year": 2026
           },
           {
@@ -20759,7 +20759,7 @@
             "ror": "https://ror.org/01h531d29"
           }
         ],
-        "fwci": 1.4299,
+        "fwci": 1.4264,
         "has_content": {
           "grobid_xml": false,
           "pdf": false
@@ -21178,7 +21178,7 @@
           "https://openalex.org/W4412353495",
           "https://openalex.org/W2951628800"
         ],
-        "relevance_score": 108.841034,
+        "relevance_score": 110.648994,
         "reviewed_by_count": 0,
         "study_designs": [],
         "sustainable_development_goals": [
@@ -21248,7 +21248,7 @@
           }
         ],
         "type": "review",
-        "updated_date": "2026-12-03T09:09:56.398399"
+        "updated_date": "2026-12-07T08:38:52.554165"
       },
       "relevance": "High",
       "source_confidence": "High for bibliographic discovery; engineering claims require human review",
@@ -21359,7 +21359,7 @@
       ],
       "canonical_url": "https://doi.org/10.1201/9781003156222-58",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "42d9f4625d46442f",
       "engineering_relevance_tags": [
         "thermal performance"
@@ -21367,7 +21367,7 @@
       "human_review_required": false,
       "internal_id": "42d9f4625d46442f",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "fem analysis of heat transfer in porous asphalt pavement",
       "organization": null,
@@ -21524,7 +21524,7 @@
             "URL": "https://www.taylorfrancis.com/books/9781000369007/chapters/10.1201/9781003156222-58"
           }
         },
-        "score": 21.378197,
+        "score": 21.378819,
         "source": "Crossref",
         "title": [
           "FEM analysis of heat transfer in porous asphalt pavement"
@@ -21656,7 +21656,7 @@
       ],
       "canonical_url": "https://doi.org/10.1061/jhtrcq.0000869",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "439aa3ccb4deb312",
       "engineering_relevance_tags": [
         "construction"
@@ -21664,7 +21664,7 @@
       "human_review_required": true,
       "internal_id": "439aa3ccb4deb312",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "research on asphalt pavement construction temperature control model based on feedback and control theory",
       "organization": null,
@@ -21866,7 +21866,7 @@
             "URL": "https://ascelibrary.org/doi/10.1061/JHTRCQ.0000869"
           }
         },
-        "score": 18.103277,
+        "score": 18.106228,
         "short-container-title": [
           "J. Highway Transp. Res. Dev. (English Ed.)"
         ],
@@ -21905,7 +21905,7 @@
       ],
       "canonical_url": "https://www.semanticscholar.org/paper/ff2c7b46834e28e557444e175868c1f0d22f36bf",
       "country": null,
-      "discovered_at": "2026-11-19T15:32:01Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "43c60071475f94c5",
       "engineering_relevance_tags": [
         "construction",
@@ -21914,7 +21914,7 @@
       "human_review_required": true,
       "internal_id": "43c60071475f94c5",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-11-19T15:32:01Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "development and evaluation of strc coating for cooling asphalt pavement and mitigating urban heat island effects",
       "organization": null,
@@ -22410,7 +22410,7 @@
       ],
       "canonical_url": "https://doi.org/10.1016/j.conbuildmat.2024.139476",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "4bdd1dfea4f53502",
       "engineering_relevance_tags": [
         "construction",
@@ -22419,7 +22419,7 @@
       "human_review_required": true,
       "internal_id": "4bdd1dfea4f53502",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "composite phase change materials coupled with radiative cooling for asphalt pavement thermal management",
       "organization": null,
@@ -23121,7 +23121,7 @@
           "https://openalex.org/W4388940035",
           "https://openalex.org/W4385596002"
         ],
-        "relevance_score": 130.42513,
+        "relevance_score": 130.00874,
         "reviewed_by_count": 0,
         "study_designs": [],
         "sustainable_development_goals": [
@@ -23219,7 +23219,7 @@
       ],
       "canonical_url": "https://doi.org/10.1007/978-3-030-46455-4_23",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "4c193a397dcb90bd",
       "engineering_relevance_tags": [
         "durability"
@@ -23227,7 +23227,7 @@
       "human_review_required": false,
       "internal_id": "4c193a397dcb90bd",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "active mitigation of low temperature cracking in asphalt pavements",
       "organization": null,
@@ -23434,7 +23434,7 @@
         "citation_normalized_percentile": {
           "is_in_top_10_percent": false,
           "is_in_top_1_percent": false,
-          "value": 0.51750755
+          "value": 0.51929162
         },
         "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3202536793",
         "cited_by_count": 2,
@@ -23556,7 +23556,7 @@
             "ror": "https://ror.org/00k4n6c32"
           }
         ],
-        "fwci": 0.6286,
+        "fwci": 0.6317,
         "has_content": {
           "grobid_xml": false,
           "pdf": false
@@ -23714,8 +23714,7 @@
           {
             "display_name": "Proceedings of the RILEM International Symposium on Bituminous Materials: ISBM Lyon 2020",
             "id": "https://openalex.org/W4200293684",
-            "link_type": "volume",
-            "relationship": "volume"
+            "link_type": "subwork"
           }
         ],
         "primary_location": {
@@ -23801,7 +23800,7 @@
           "https://openalex.org/W2179905492",
           "https://openalex.org/W2391310235"
         ],
-        "relevance_score": 82.55754,
+        "relevance_score": 82.55428,
         "reviewed_by_count": 0,
         "study_designs": [],
         "sustainable_development_goals": [
@@ -23871,7 +23870,7 @@
           }
         ],
         "type": "conference-paper",
-        "updated_date": "2026-11-22T12:46:00.618207"
+        "updated_date": "2026-12-07T08:38:52.554165"
       },
       "relevance": "Medium",
       "source_confidence": "High for bibliographic discovery; engineering claims require human review",
@@ -23897,7 +23896,7 @@
       ],
       "canonical_url": "https://openalex.org/W650316821",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "4d28e8bbfc81b65d",
       "engineering_relevance_tags": [
         "surface temperature"
@@ -23905,7 +23904,7 @@
       "human_review_required": false,
       "internal_id": "4d28e8bbfc81b65d",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "development of surface treatment technology targeting temperature reduction of asphalt pavement",
       "organization": null,
@@ -24501,7 +24500,7 @@
           "https://openalex.org/W7034012621",
           "https://openalex.org/W2156766479"
         ],
-        "relevance_score": 89.05354,
+        "relevance_score": 89.9058,
         "reviewed_by_count": 0,
         "study_designs": [],
         "sustainable_development_goals": [
@@ -24675,7 +24674,7 @@
       ],
       "canonical_url": "https://doi.org/10.3390/su18041876",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "50222f03e9ff6596",
       "engineering_relevance_tags": [
         "thermal performance",
@@ -24685,7 +24684,7 @@
       "human_review_required": false,
       "internal_id": "50222f03e9ff6596",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "high albedo interlocking concrete block pavement for urban heat island mitigation",
       "organization": null,
@@ -25272,7 +25271,7 @@
             "URL": "https://www.mdpi.com/2071-1050/18/4/1876"
           }
         },
-        "score": 27.4708,
+        "score": 27.494228,
         "short-container-title": [
           "Sustainability"
         ],
@@ -25313,13 +25312,13 @@
       ],
       "canonical_url": "https://doi.org/10.1016/j.coldregions.2011.11.003",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "50cdafd115f7a6ef",
       "engineering_relevance_tags": [],
       "human_review_required": false,
       "internal_id": "50cdafd115f7a6ef",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "unilateral heat transfer asphalt pavement for permafrost protection",
       "organization": null,
@@ -26133,7 +26132,7 @@
             "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0165232X11002333"
           }
         },
-        "score": 22.369942,
+        "score": 22.349577,
         "short-container-title": [
           "Cold Regions Science and Technology"
         ],
@@ -26170,7 +26169,7 @@
       ],
       "canonical_url": "https://doi.org/10.1007/978-981-97-8213-0_32",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "5118d9059aa278af",
       "engineering_relevance_tags": [
         "surface temperature"
@@ -26178,7 +26177,7 @@
       "human_review_required": false,
       "internal_id": "5118d9059aa278af",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "development of pavement with road surface temperature reduction and rainwater storage effect",
       "organization": null,
@@ -26544,7 +26543,7 @@
             "URL": "https://link.springer.com/10.1007/978-981-97-8213-0_32"
           }
         },
-        "score": 23.727667,
+        "score": 23.731209,
         "source": "Crossref",
         "title": [
           "Development of Pavement with Road Surface Temperature Reduction and Rainwater Storage Effect"
@@ -26982,7 +26981,7 @@
       ],
       "canonical_url": "https://doi.org/10.1016/j.uclim.2024.102042",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "56ee2e996691a7eb",
       "engineering_relevance_tags": [
         "environmental / climatic conditions",
@@ -26991,7 +26990,7 @@
       "human_review_required": false,
       "internal_id": "56ee2e996691a7eb",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "pavement watering as an urban heat mitigation technique",
       "organization": null,
@@ -27960,7 +27959,7 @@
             "URL": "https://linkinghub.elsevier.com/retrieve/pii/S2212095524002384"
           }
         },
-        "score": 30.781181,
+        "score": 30.795242,
         "short-container-title": [
           "Urban Climate"
         ],
@@ -28075,13 +28074,13 @@
       ],
       "canonical_url": "https://doi.org/10.1061/41072(359)38",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "5bab996840505901",
       "engineering_relevance_tags": [],
       "human_review_required": false,
       "internal_id": "5bab996840505901",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "mnroad pavement temperature profiles",
       "organization": null,
@@ -28238,7 +28237,7 @@
             "URL": "https://ascelibrary.org/doi/10.1061/41072%28359%2938"
           }
         },
-        "score": 18.5994,
+        "score": 18.601028,
         "source": "Crossref",
         "title": [
           "MnROAD Pavement Temperature Profiles"
@@ -28269,7 +28268,7 @@
       ],
       "canonical_url": "https://doi.org/10.3141/2403-06",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "5d2f6c3fbb7be3ed",
       "engineering_relevance_tags": [
         "pumping / energy consumption",
@@ -28282,7 +28281,7 @@
       "human_review_required": true,
       "internal_id": "5d2f6c3fbb7be3ed",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "decision methodology for temperature control of pavements",
       "organization": null,
@@ -29337,7 +29336,7 @@
           "https://openalex.org/W4412635456",
           "https://openalex.org/W3195748334"
         ],
-        "relevance_score": 79.42556,
+        "relevance_score": 80.20026,
         "reviewed_by_count": 0,
         "study_designs": [],
         "sustainable_development_goals": [
@@ -29433,6 +29432,90 @@
       "validation_quality": "Unknown",
       "year": 2014
     },
+    "600fadc8c9c6b394": {
+      "DOI": "10.21203/rs.3.rs-7457711/v1",
+      "abstract_or_summary": "Urban heat islands (UHIs), exacerbated by conventional asphalt pavements that absorb up to 95% of solar radiation, elevate urban temperatures, energy demands, and air pollution. To mitigate UHI effects, this study investigates the thermal and mechanical performance of asphalt pavements modi\ufffded with titanium dioxide (TiO 2 ), a photocatalytic pigment that enhances solar re\ufffdectance and promotes surface cooling. The physicochemical properties of reference and TiO 2 modi\ufffded asphalt mastics were evaluated, including penetration, softening point, and rheo-logical behavior (rutting resistance via G*/sin \u03b4 and fatigue performance via G*\u00b7sin \u03b4 ). Aging effects were assessed through controlled UV and oxidative exposure. Results demonstrate that TiO 2 incorporation increased solar re\ufffdectance by 45,5% in 12 months, reducing surface temperatures by up to 8\u00b0C compared to conventional asphalt pavement. This cooling effect, attributed to TiO 2 \u2019s dual role as a photon-reective and photocatalytic material, was maintained even after aging, with the solar re\ufffdectance increasing under outdoors environmental degradation. Mechanically, the modi\ufffded mastic exhibited comparable rutting resistance and enhanced fatigue performance to reference mastic. Furthermore, TiO 2 modi\ufffded specimens demonstrated enhanced moisture resistance (modi\ufffded Lottman test) and retained deformation resistance comparable to conventional asphalt mixture in wheel tracking tests. These \ufffdndings position TiO 2 modi\ufffded asphalt mastic as a multifunctional solution for UHI mitigation, combining passive radiative cooling, photocatalytic pollution reduction, and robust pavement performance. Future work should optimize TiO 2 dispersion protocols and evaluate long-term cost-benet ratios for scalable urban implementation.",
+      "alternative_or_competitor_relevance": "Not Reported",
+      "authors": [
+        "Pablo Cabrera",
+        "I. Ferrero",
+        "G. Botasso",
+        "A. C. Castro Luna"
+      ],
+      "canonical_url": "https://www.semanticscholar.org/paper/249dfcc6f0ec42d55912aa2cbebc0037f90e5204",
+      "country": null,
+      "discovered_at": "2026-12-07T18:44:40Z",
+      "duplicate_of": null,
+      "engineering_relevance_tags": [
+        "surface temperature",
+        "durability",
+        "environmental / climatic conditions",
+        "urban heat mitigation"
+      ],
+      "human_review_required": false,
+      "internal_id": "600fadc8c9c6b394",
+      "item_type": "Research Paper",
+      "last_seen_at": "2026-12-07T18:44:40Z",
+      "location": null,
+      "normalized_title": "thermo rheological characterization and performance evaluation of sustainable tio2 modified hot mix asphalt hma formulations for urban pavement infrastructure",
+      "organization": null,
+      "patent_publication_number": null,
+      "patent_review_trigger": false,
+      "project_maturity": "Unknown",
+      "publication": "Research Square",
+      "raw_source_reference": {
+        "abstract": "Urban heat islands (UHIs), exacerbated by conventional asphalt pavements that absorb up to 95% of solar radiation, elevate urban temperatures, energy demands, and air pollution. To mitigate UHI effects, this study investigates the thermal and mechanical performance of asphalt pavements modi\ufffded with titanium dioxide (TiO 2 ), a photocatalytic pigment that enhances solar re\ufffdectance and promotes surface cooling. The physicochemical properties of reference and TiO 2 modi\ufffded asphalt mastics were evaluated, including penetration, softening point, and rheo-logical behavior (rutting resistance via G*/sin \u03b4 and fatigue performance via G*\u00b7sin \u03b4 ). Aging effects were assessed through controlled UV and oxidative exposure. Results demonstrate that TiO 2 incorporation increased solar re\ufffdectance by 45,5% in 12 months, reducing surface temperatures by up to 8\u00b0C compared to conventional asphalt pavement. This cooling effect, attributed to TiO 2 \u2019s dual role as a photon-reective and photocatalytic material, was maintained even after aging, with the solar re\ufffdectance increasing under outdoors environmental degradation. Mechanically, the modi\ufffded mastic exhibited comparable rutting resistance and enhanced fatigue performance to reference mastic. Furthermore, TiO 2 modi\ufffded specimens demonstrated enhanced moisture resistance (modi\ufffded Lottman test) and retained deformation resistance comparable to conventional asphalt mixture in wheel tracking tests. These \ufffdndings position TiO 2 modi\ufffded asphalt mastic as a multifunctional solution for UHI mitigation, combining passive radiative cooling, photocatalytic pollution reduction, and robust pavement performance. Future work should optimize TiO 2 dispersion protocols and evaluate long-term cost-benet ratios for scalable urban implementation.",
+        "authors": [
+          {
+            "authorId": "2322692881",
+            "name": "Pablo Cabrera"
+          },
+          {
+            "authorId": "2335537312",
+            "name": "I. Ferrero"
+          },
+          {
+            "authorId": "95268503",
+            "name": "G. Botasso"
+          },
+          {
+            "authorId": "2490478403",
+            "name": "A. C. Castro Luna"
+          }
+        ],
+        "externalIds": {
+          "CorpusId": 297098315,
+          "DOI": "10.21203/rs.3.rs-7457711/v1"
+        },
+        "openAccessPdf": {
+          "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.21203/rs.3.rs-7457711/v1?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.21203/rs.3.rs-7457711/v1, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use.",
+          "license": "CCBY",
+          "status": "GREEN",
+          "url": "https://www.researchsquare.com/article/rs-7457711/latest.pdf"
+        },
+        "paperId": "249dfcc6f0ec42d55912aa2cbebc0037f90e5204",
+        "publicationTypes": [
+          "Study"
+        ],
+        "title": "Thermo-Rheological Characterization and Performance Evaluation of Sustainable TiO2-Modified Hot Mix Asphalt (HMA) Formulations for Urban Pavement Infrastructure",
+        "url": "https://www.semanticscholar.org/paper/249dfcc6f0ec42d55912aa2cbebc0037f90e5204",
+        "venue": "Research Square",
+        "year": 2025
+      },
+      "relevance": "Medium",
+      "source_confidence": "High for bibliographic discovery; engineering claims require human review",
+      "source_name": "Semantic Scholar",
+      "source_url": "https://api.semanticscholar.org/graph/v1/paper/search?query=urban+pavement+cooling&limit=5&fields=title%2Curl%2Cabstract%2Cyear%2Cauthors%2Cvenue%2CexternalIds%2CpublicationTypes",
+      "status": "NEW",
+      "technology_families": [
+        "Controls / Digital Systems",
+        "Construction / Durability"
+      ],
+      "title": "Thermo-Rheological Characterization and Performance Evaluation of Sustainable TiO2-Modified Hot Mix Asphalt (HMA) Formulations for Urban Pavement Infrastructure",
+      "update_reasons": [],
+      "validation_quality": "Unknown",
+      "year": 2025
+    },
     "60a5e01557db370d": {
       "DOI": "10.1007/978-981-16-7509-6_4",
       "abstract_or_summary": null,
@@ -29444,13 +29527,13 @@
       ],
       "canonical_url": "https://doi.org/10.1007/978-981-16-7509-6_4",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "60a5e01557db370d",
       "engineering_relevance_tags": [],
       "human_review_required": false,
       "internal_id": "60a5e01557db370d",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "thermal behavior of a pcm incorporated concrete pavement",
       "organization": null,
@@ -29781,7 +29864,7 @@
             "URL": "https://link.springer.com/10.1007/978-981-16-7509-6_4"
           }
         },
-        "score": 21.615402,
+        "score": 21.598318,
         "source": "Crossref",
         "title": [
           "Thermal Behavior of a PCM Incorporated Concrete Pavement"
@@ -30999,7 +31082,7 @@
       ],
       "canonical_url": "https://doi.org/10.21122/1029-7448-2019-62-6-536-546",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "6dcd03a74b89589b",
       "engineering_relevance_tags": [
         "commercial maturity"
@@ -31007,7 +31090,7 @@
       "human_review_required": false,
       "internal_id": "6dcd03a74b89589b",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "heat resistance and heat and mass transfer in road pavements",
       "organization": null,
@@ -32456,7 +32539,7 @@
           "https://openalex.org/W4205886848",
           "https://openalex.org/W4409405969"
         ],
-        "relevance_score": 98.51285,
+        "relevance_score": 98.80986,
         "reviewed_by_count": 0,
         "study_designs": [],
         "sustainable_development_goals": [
@@ -32552,13 +32635,13 @@
       ],
       "canonical_url": "https://doi.org/10.2139/ssrn.5004444",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "7127c3b54fe00d0a",
       "engineering_relevance_tags": [],
       "human_review_required": false,
       "internal_id": "7127c3b54fe00d0a",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "thermal behavior ofwaste ceramic mortar pavement and normat concrete pavement",
       "organization": null,
@@ -32764,7 +32847,7 @@
             "URL": "https://www.ssrn.com/abstract=5004444"
           }
         },
-        "score": 23.026901,
+        "score": 23.027555,
         "source": "Crossref",
         "subtype": "preprint",
         "title": [
@@ -33377,7 +33460,7 @@
       ],
       "canonical_url": "https://doi.org/10.3141/2456-10",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "77724678b6d32ece",
       "engineering_relevance_tags": [
         "field validation",
@@ -33386,7 +33469,7 @@
       "human_review_required": true,
       "internal_id": "77724678b6d32ece",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "prediction of asphalt pavement temperature profile with finite control volume method",
       "organization": null,
@@ -33750,7 +33833,7 @@
             "URL": "https://journals.sagepub.com/doi/10.3141/2456-10"
           }
         },
-        "score": 18.272598,
+        "score": 18.273724,
         "short-container-title": [
           "Transportation Research Record: Journal of the Transportation Research Board"
         ],
@@ -33785,7 +33868,7 @@
       ],
       "canonical_url": "https://doi.org/10.1016/b978-0-12-803476-7.00011-8",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "7c23e49b3929d672",
       "engineering_relevance_tags": [
         "urban heat mitigation"
@@ -33793,7 +33876,7 @@
       "human_review_required": false,
       "internal_id": "7c23e49b3929d672",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "pavement thermal modeling",
       "organization": null,
@@ -33934,7 +34017,7 @@
             "URL": "https://linkinghub.elsevier.com/retrieve/pii/B9780128034767000118"
           }
         },
-        "score": 19.961771,
+        "score": 19.956102,
         "source": "Crossref",
         "title": [
           "Pavement Thermal Modeling"
@@ -35006,7 +35089,7 @@
       ],
       "canonical_url": "https://www.semanticscholar.org/paper/b68a671a20087a52605695e795d92ab18e7fd7a3",
       "country": null,
-      "discovered_at": "2026-11-19T15:32:01Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "7d058e6d1bb8186b",
       "engineering_relevance_tags": [
         "thermal performance",
@@ -35019,7 +35102,7 @@
       "human_review_required": true,
       "internal_id": "7d058e6d1bb8186b",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-11-19T15:32:01Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "evaluation of the cooling performance of various heat reflective cool pavement coatings for urban heat island mitigation",
       "organization": null,
@@ -35089,7 +35172,7 @@
       ],
       "canonical_url": "https://doi.org/10.1016/j.rser.2021.111171",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "7f52cd83e20b5e26",
       "engineering_relevance_tags": [
         "urban heat mitigation"
@@ -35097,7 +35180,7 @@
       "human_review_required": false,
       "internal_id": "7f52cd83e20b5e26",
       "item_type": "Review Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "cool pavements for urban heat island mitigation a synthetic review",
       "organization": null,
@@ -35891,7 +35974,7 @@
           "https://openalex.org/W7127252320",
           "https://openalex.org/W7165134413"
         ],
-        "relevance_score": 142.7156,
+        "relevance_score": 143.31349,
         "reviewed_by_count": 0,
         "study_designs": [],
         "sustainable_development_goals": [
@@ -36969,7 +37052,7 @@
       ],
       "canonical_url": "https://doi.org/10.1016/j.conbuildmat.2023.133787",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "8ac95ac34990a2ab",
       "engineering_relevance_tags": [
         "construction",
@@ -36978,7 +37061,7 @@
       "human_review_required": true,
       "internal_id": "8ac95ac34990a2ab",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "experimental investigation on performance of composite thermochromic and ice melting coatings for dynamic pavement temperature control",
       "organization": null,
@@ -37435,7 +37518,7 @@
         "citation_normalized_percentile": {
           "is_in_top_10_percent": false,
           "is_in_top_1_percent": false,
-          "value": 0.80155284
+          "value": 0.79917276
         },
         "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4388066238",
         "cited_by_count": 15,
@@ -37591,7 +37674,7 @@
             "ror": null
           }
         ],
-        "fwci": 1.5591,
+        "fwci": 1.5426,
         "has_content": {
           "grobid_xml": false,
           "pdf": false
@@ -37873,7 +37956,7 @@
           "https://openalex.org/W4313245058",
           "https://openalex.org/W3082756401"
         ],
-        "relevance_score": 108.12364,
+        "relevance_score": 108.374306,
         "reviewed_by_count": 0,
         "study_designs": [],
         "sustainable_development_goals": [
@@ -37971,7 +38054,7 @@
       ],
       "canonical_url": "https://doi.org/10.3141/1813-01",
       "country": null,
-      "discovered_at": "2026-12-05T15:20:58Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "8cd07918fe08dc21",
       "engineering_relevance_tags": [
         "construction",
@@ -37981,7 +38064,7 @@
       "human_review_required": true,
       "internal_id": "8cd07918fe08dc21",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-12-05T15:20:58Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "importance of concrete temperature control during concrete pavement construction in hot weather conditions",
       "organization": null,
@@ -39086,7 +39169,7 @@
           "https://openalex.org/W2502166019",
           "https://openalex.org/W590450352"
         ],
-        "relevance_score": 73.36152,
+        "relevance_score": 73.02324,
         "reviewed_by_count": 0,
         "study_designs": [],
         "sustainable_development_goals": [],
@@ -39174,7 +39257,7 @@
       ],
       "canonical_url": "https://doi.org/10.1016/j.scs.2020.102476",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "8cd200ffad85ff85",
       "engineering_relevance_tags": [
         "urban heat mitigation"
@@ -39182,7 +39265,7 @@
       "human_review_required": false,
       "internal_id": "8cd200ffad85ff85",
       "item_type": "Review Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "urban heat island studies with emphasis on urban pavements a review",
       "organization": null,
@@ -40026,7 +40109,7 @@
           "https://openalex.org/W2194360737",
           "https://openalex.org/W3091938993"
         ],
-        "relevance_score": 157.4232,
+        "relevance_score": 158.2914,
         "reviewed_by_count": 0,
         "study_designs": [],
         "sustainable_development_goals": [
@@ -40122,7 +40205,7 @@
       ],
       "canonical_url": "https://doi.org/10.1088/1757-899x/1039/1/012018",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "8f5cb0d7abdd6c83",
       "engineering_relevance_tags": [
         "durability",
@@ -40132,7 +40215,7 @@
       "human_review_required": true,
       "internal_id": "8f5cb0d7abdd6c83",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "mitigation possibilities of concrete pavement degradation",
       "organization": null,
@@ -40549,7 +40632,7 @@
             "URL": "https://iopscience.iop.org/article/10.1088/1757-899X/1039/1/012018"
           }
         },
-        "score": 19.534828,
+        "score": 19.533405,
         "short-container-title": [
           "IOP Conf. Ser.: Mater. Sci. Eng."
         ],
@@ -40585,7 +40668,7 @@
       ],
       "canonical_url": "https://www.semanticscholar.org/paper/71ba0754c37ce922f72de78ac9b656746ae5dc85",
       "country": null,
-      "discovered_at": "2026-11-24T17:08:58Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "902a63eaff883c7e",
       "engineering_relevance_tags": [
         "surface temperature",
@@ -40595,7 +40678,7 @@
       "human_review_required": false,
       "internal_id": "887094f39be63a79",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-11-24T17:08:58Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "modelling pavement watering effects on urban heat mitigation with a fast urban climate model",
       "organization": null,
@@ -40641,7 +40724,7 @@
       "relevance": "Medium",
       "source_confidence": "High for bibliographic discovery; engineering claims require human review",
       "source_name": "Semantic Scholar",
-      "source_url": "https://api.semanticscholar.org/graph/v1/paper/search?query=pavement+temperature+mitigation&limit=5&fields=title%2Curl%2Cabstract%2Cyear%2Cauthors%2Cvenue%2CexternalIds%2CpublicationTypes",
+      "source_url": "https://api.semanticscholar.org/graph/v1/paper/search?query=pavement+urban+heat+mitigation&limit=5&fields=title%2Curl%2Cabstract%2Cyear%2Cauthors%2Cvenue%2CexternalIds%2CpublicationTypes",
       "status": "PREVIOUSLY_SEEN",
       "technology_families": [
         "Measurement / Validation"
@@ -40661,13 +40744,13 @@
       ],
       "canonical_url": "https://doi.org/10.1007/s11356-025-36834-1",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "912e4827660c0168",
       "engineering_relevance_tags": [],
       "human_review_required": false,
       "internal_id": "912e4827660c0168",
       "item_type": "Review Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "urban cooling through pavement innovation a review of strategies and materials",
       "organization": null,
@@ -41754,7 +41837,7 @@
             "URL": "https://link.springer.com/10.1007/s11356-025-36834-1"
           }
         },
-        "score": 21.475986,
+        "score": 21.48131,
         "short-container-title": [
           "Environ Sci Pollut Res"
         ],
@@ -43800,7 +43883,7 @@
       ],
       "canonical_url": "https://doi.org/10.46610/joidrp.2026.v011i01.004",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "9c2aa8ef8d371751",
       "engineering_relevance_tags": [
         "surface temperature",
@@ -43813,7 +43896,7 @@
       "human_review_required": true,
       "internal_id": "9c2aa8ef8d371751",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "urban heat island effect and sustainable pavement materials",
       "organization": null,
@@ -43959,7 +44042,7 @@
             "URL": "https://matjournals.net/engineering/index.php/JoIDRP/article/view/3699"
           }
         },
-        "score": 30.625051,
+        "score": 30.618778,
         "short-container-title": [
           "JoIDRP"
         ],
@@ -43999,7 +44082,7 @@
       ],
       "canonical_url": "https://doi.org/10.1038/s41467-023-36972-5",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "9c91e7a67a18981d",
       "engineering_relevance_tags": [
         "environmental / climatic conditions",
@@ -44010,7 +44093,7 @@
       "human_review_required": true,
       "internal_id": "cdbfd70479d16bf2",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "evidence based guidance on reflective pavement for urban heat mitigation in arizona",
       "organization": null,
@@ -45321,7 +45404,7 @@
           "https://openalex.org/W4321201811",
           "https://openalex.org/W7222260717"
         ],
-        "relevance_score": 137.89587,
+        "relevance_score": 138.23317,
         "reviewed_by_count": 0,
         "study_designs": [],
         "sustainable_development_goals": [
@@ -45417,13 +45500,13 @@
       ],
       "canonical_url": "https://doi.org/10.1016/j.geothermics.2017.02.002",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "9df07e5d2ec06b63",
       "engineering_relevance_tags": [],
       "human_review_required": false,
       "internal_id": "9df07e5d2ec06b63",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "pavement temperature mitigation by the means of geothermally and solar heated air",
       "organization": null,
@@ -45997,7 +46080,7 @@
             "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0375650517300548"
           }
         },
-        "score": 20.467457,
+        "score": 20.46917,
         "short-container-title": [
           "Geothermics"
         ],
@@ -46034,7 +46117,7 @@
       ],
       "canonical_url": "https://doi.org/10.1016/j.scitotenv.2018.04.041",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "9f96b6958efcd0bf",
       "engineering_relevance_tags": [
         "urban heat mitigation",
@@ -46043,7 +46126,7 @@
       "human_review_required": false,
       "internal_id": "9f96b6958efcd0bf",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "a new structure of permeable pavement for mitigating urban heat island",
       "organization": null,
@@ -46652,7 +46735,7 @@
           "https://openalex.org/W4322209962",
           "https://openalex.org/W4412451991"
         ],
-        "relevance_score": 134.51875,
+        "relevance_score": 133.86908,
         "reviewed_by_count": 0,
         "study_designs": [],
         "sustainable_development_goals": [
@@ -46749,13 +46832,13 @@
       ],
       "canonical_url": "https://doi.org/10.1016/j.trd.2021.102753",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "a05334803f34000a",
       "engineering_relevance_tags": [],
       "human_review_required": false,
       "internal_id": "a05334803f34000a",
       "item_type": "Review Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "a review on solar pavement and photovoltaic thermal pv t system",
       "organization": null,
@@ -48240,7 +48323,7 @@
             "URL": "https://linkinghub.elsevier.com/retrieve/pii/S1361920921000572"
           }
         },
-        "score": 18.075325,
+        "score": 18.05572,
         "short-container-title": [
           "Transportation Research Part D: Transport and Environment"
         ],
@@ -48276,7 +48359,7 @@
       ],
       "canonical_url": "https://doi.org/10.65302/icj.2026.100037",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "a1be85238b90824a",
       "engineering_relevance_tags": [
         "durability"
@@ -48284,7 +48367,7 @@
       "human_review_required": false,
       "internal_id": "a1be85238b90824a",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "concrete as thermal energy storage system and anti icing pavement system",
       "organization": null,
@@ -48427,7 +48510,7 @@
             "URL": "https://www.icjonline.com/article_07_v100_03_2026"
           }
         },
-        "score": 19.5122,
+        "score": 19.535133,
         "short-container-title": [
           "ICJ"
         ],
@@ -48464,7 +48547,7 @@
       ],
       "canonical_url": "https://doi.org/10.1016/j.enbuild.2025.116149",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "a4909888aea3a831",
       "engineering_relevance_tags": [
         "urban heat mitigation",
@@ -48473,7 +48556,7 @@
       "human_review_required": false,
       "internal_id": "a4909888aea3a831",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "mitigation urban heat island by using porous and permeable block pavement",
       "organization": null,
@@ -49420,7 +49503,7 @@
             "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0378778825008795"
           }
         },
-        "score": 27.451057,
+        "score": 27.444412,
         "short-container-title": [
           "Energy and Buildings"
         ],
@@ -49457,7 +49540,7 @@
       ],
       "canonical_url": "https://doi.org/10.5194/egusphere-egu26-14185",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "a568c43f8198a818",
       "engineering_relevance_tags": [
         "surface temperature",
@@ -49468,7 +49551,7 @@
       "human_review_required": false,
       "internal_id": "a568c43f8198a818",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "coupling urban energy and microclimate models to quantify high albedo pavement cooling effects in antwerp",
       "organization": null,
@@ -49599,7 +49682,7 @@
             "URL": "https://meetingorganizer.copernicus.org/EGU26/EGU26-14185.html"
           }
         },
-        "score": 18.772879,
+        "score": 18.764837,
         "source": "Crossref",
         "subtype": "other",
         "title": [
@@ -49992,7 +50075,7 @@
       ],
       "canonical_url": "https://doi.org/10.1155/2015/540934",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "a78ad907216591bc",
       "engineering_relevance_tags": [
         "thermal performance",
@@ -50002,7 +50085,7 @@
       "human_review_required": true,
       "internal_id": "a78ad907216591bc",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "thermal behavior of an asphalt pavement in the laboratory and in the parking lot",
       "organization": null,
@@ -51118,7 +51201,7 @@
           "https://openalex.org/W2368098196",
           "https://openalex.org/W2032607287"
         ],
-        "relevance_score": 85.13158,
+        "relevance_score": 86.02779,
         "reviewed_by_count": 0,
         "study_designs": [],
         "sustainable_development_goals": [
@@ -51955,7 +52038,7 @@
       ],
       "canonical_url": "https://doi.org/10.1016/j.conbuildmat.2025.145088",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "ac5b7dff58e937da",
       "engineering_relevance_tags": [
         "construction",
@@ -51964,7 +52047,7 @@
       "human_review_required": true,
       "internal_id": "ac5b7dff58e937da",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "a sustainable pavement coating with balanced cooling and adhesion for urban heat reduction",
       "organization": null,
@@ -53182,7 +53265,7 @@
             "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0950061825052407"
           }
         },
-        "score": 19.989792,
+        "score": 19.990791,
         "short-container-title": [
           "Construction and Building Materials"
         ],
@@ -53215,7 +53298,7 @@
       "authors": [],
       "canonical_url": "https://doi.org/10.1016/c2014-0-04185-8",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "ae12658b1973b90c",
       "engineering_relevance_tags": [
         "urban heat mitigation"
@@ -53223,7 +53306,7 @@
       "human_review_required": false,
       "internal_id": "ae12658b1973b90c",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "pavement materials for heat island mitigation",
       "organization": null,
@@ -53328,7 +53411,7 @@
             "URL": "https://linkinghub.elsevier.com/retrieve/pii/C20140041858"
           }
         },
-        "score": 19.6067,
+        "score": 19.54974,
         "source": "Crossref",
         "title": [
           "Pavement Materials for Heat Island Mitigation"
@@ -53362,7 +53445,7 @@
       ],
       "canonical_url": "https://doi.org/10.14716/ijtech.v9i8.2755",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "b36ff621bcb1c8d7",
       "engineering_relevance_tags": [
         "environmental / climatic conditions",
@@ -53371,7 +53454,7 @@
       "human_review_required": false,
       "internal_id": "b36ff621bcb1c8d7",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "the impact of road pavement on urban heat island uhi phenomenon",
       "organization": null,
@@ -53818,10 +53901,10 @@
         "citation_normalized_percentile": {
           "is_in_top_10_percent": false,
           "is_in_top_1_percent": false,
-          "value": 0.80536848
+          "value": 0.80487568
         },
         "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2907481057",
-        "cited_by_count": 70,
+        "cited_by_count": 71,
         "cited_by_percentile_year": {
           "max": 97,
           "min": 96
@@ -53877,7 +53960,7 @@
             "year": 2024
           },
           {
-            "cited_by_count": 9,
+            "cited_by_count": 10,
             "year": 2023
           },
           {
@@ -53907,7 +53990,7 @@
             "ror": "https://ror.org/05b307002"
           }
         ],
-        "fwci": 1.7022,
+        "fwci": 1.695,
         "has_content": {
           "grobid_xml": true,
           "pdf": true
@@ -54178,7 +54261,7 @@
           "https://openalex.org/W4282982841",
           "https://openalex.org/W7204972367"
         ],
-        "relevance_score": 140.59114,
+        "relevance_score": 142.25847,
         "reviewed_by_count": 0,
         "study_designs": [],
         "sustainable_development_goals": [
@@ -54253,7 +54336,7 @@
           }
         ],
         "type": "article",
-        "updated_date": "2026-12-05T11:01:43.913822"
+        "updated_date": "2026-12-07T08:38:52.554165"
       },
       "relevance": "Medium",
       "source_confidence": "High for bibliographic discovery; engineering claims require human review",
@@ -54280,13 +54363,13 @@
       ],
       "canonical_url": "https://doi.org/10.1061/9780784482599.024",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "b536ab00c2d4b13e",
       "engineering_relevance_tags": [],
       "human_review_required": false,
       "internal_id": "b536ab00c2d4b13e",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "thermal behavior of flexible pavement containing foam glass aggregates as thermal insulation layer",
       "organization": null,
@@ -54524,7 +54607,7 @@
             "URL": "https://ascelibrary.org/doi/10.1061/9780784482599.024"
           }
         },
-        "score": 19.880682,
+        "score": 19.880318,
         "source": "Crossref",
         "title": [
           "Thermal Behavior of Flexible Pavement Containing Foam Glass Aggregates as Thermal Insulation Layer"
@@ -54561,7 +54644,7 @@
       ],
       "canonical_url": "https://doi.org/10.1016/j.conbuildmat.2026.147286",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "b5456caf77ee0af0",
       "engineering_relevance_tags": [
         "construction"
@@ -54569,7 +54652,7 @@
       "human_review_required": true,
       "internal_id": "f97d010aa8de8e3f",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "design and thermal conduction mechanism of highly thermally conductive semi flexible asphalt concrete for pavement thermal management",
       "organization": null,
@@ -55153,7 +55236,7 @@
         "citation_normalized_percentile": {
           "is_in_top_10_percent": false,
           "is_in_top_1_percent": false,
-          "value": 0.75316255
+          "value": 0.75163536
         },
         "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7166872354",
         "cited_by_count": 1,
@@ -55334,7 +55417,7 @@
             "ror": null
           }
         ],
-        "fwci": 1.495,
+        "fwci": 1.4797,
         "has_content": {
           "grobid_xml": false,
           "pdf": false
@@ -55605,7 +55688,7 @@
           "https://openalex.org/W2485194969",
           "https://openalex.org/W2793242325"
         ],
-        "relevance_score": 116.41033,
+        "relevance_score": 117.279526,
         "reviewed_by_count": 0,
         "study_designs": [],
         "sustainable_development_goals": [
@@ -58229,7 +58312,7 @@
       ],
       "canonical_url": "https://doi.org/10.1016/j.jreng.2024.12.008",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "b7b2e05793ddfd81",
       "engineering_relevance_tags": [
         "surface temperature"
@@ -58237,7 +58320,7 @@
       "human_review_required": false,
       "internal_id": "b7b2e05793ddfd81",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "evaluation of effective parameters on pavement surface temperature",
       "organization": null,
@@ -58993,7 +59076,7 @@
             "URL": "https://linkinghub.elsevier.com/retrieve/pii/S2097049825000344"
           }
         },
-        "score": 21.285883,
+        "score": 21.291504,
         "short-container-title": [
           "Journal of Road Engineering"
         ],
@@ -59125,7 +59208,7 @@
       ],
       "canonical_url": "https://doi.org/10.1061/(asce)mt.1943-5533.0000872",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "c1603506e364878d",
       "engineering_relevance_tags": [
         "urban heat mitigation"
@@ -59133,7 +59216,7 @@
       "human_review_required": false,
       "internal_id": "c1603506e364878d",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "unidirectional heat transfer asphalt pavement for mitigating the urban heat island effect",
       "organization": null,
@@ -59614,7 +59697,7 @@
             "URL": "https://ascelibrary.org/doi/10.1061/%28ASCE%29MT.1943-5533.0000872"
           }
         },
-        "score": 21.32909,
+        "score": 21.330414,
         "short-container-title": [
           "J. Mater. Civ. Eng."
         ],
@@ -59802,7 +59885,7 @@
       ],
       "canonical_url": "https://www.semanticscholar.org/paper/5eca2f015e095f4b12aa92b014e9e49c4d596ae2",
       "country": null,
-      "discovered_at": "2026-11-20T15:02:06Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "ca327688907c1e34",
       "engineering_relevance_tags": [
         "construction",
@@ -59812,7 +59895,7 @@
       "human_review_required": true,
       "internal_id": "ca327688907c1e34",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-11-20T15:02:06Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "eco friendly bismuth vanadate iron oxide yellow composite heat reflective coating for sustainable pavement urban heat island mitigation",
       "organization": null,
@@ -59897,7 +59980,7 @@
       ],
       "canonical_url": "https://doi.org/10.1007/978-3-030-87016-4_2",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "caa3a54f8fa489f6",
       "engineering_relevance_tags": [
         "urban heat mitigation"
@@ -59905,7 +59988,7 @@
       "human_review_required": false,
       "internal_id": "caa3a54f8fa489f6",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "empirical evaluation of urban heat island pavements related cagliari case study",
       "organization": null,
@@ -60113,7 +60196,7 @@
         "citation_normalized_percentile": {
           "is_in_top_10_percent": false,
           "is_in_top_1_percent": false,
-          "value": 0.64298561
+          "value": 0.64899492
         },
         "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W3200995346",
         "cited_by_count": 2,
@@ -60287,7 +60370,7 @@
             "ror": "https://ror.org/0166hxq48"
           }
         ],
-        "fwci": 0.9156,
+        "fwci": 0.9286,
         "has_content": {
           "grobid_xml": false,
           "pdf": false
@@ -60416,8 +60499,7 @@
           {
             "display_name": "Computational Science and Its Applications \u2013 ICCSA 2021: 21st International Conference, Cagliari, Italy, September 13\u201316, 2021, Proceedings, Part X",
             "id": "https://openalex.org/W4298018101",
-            "link_type": "volume",
-            "relationship": "volume"
+            "link_type": "subwork"
           }
         ],
         "primary_location": {
@@ -60514,10 +60596,9 @@
           "https://openalex.org/W2809874728",
           "https://openalex.org/W2855077362",
           "https://openalex.org/W2971795275",
-          "https://openalex.org/W6884308539",
           "https://openalex.org/W7023730641"
         ],
-        "referenced_works_count": 29,
+        "referenced_works_count": 28,
         "related_works": [
           "https://openalex.org/W2159239750",
           "https://openalex.org/W4282982841",
@@ -60530,7 +60611,7 @@
           "https://openalex.org/W2307352310",
           "https://openalex.org/W4293153283"
         ],
-        "relevance_score": 181.21922,
+        "relevance_score": 181.8532,
         "reviewed_by_count": 0,
         "study_designs": [],
         "sustainable_development_goals": [
@@ -60600,7 +60681,7 @@
           }
         ],
         "type": "conference-paper",
-        "updated_date": "2026-11-25T09:40:18.809321"
+        "updated_date": "2026-12-07T08:38:52.554165"
       },
       "relevance": "Medium",
       "source_confidence": "High for bibliographic discovery; engineering claims require human review",
@@ -60627,7 +60708,7 @@
       ],
       "canonical_url": "https://doi.org/10.1016/j.jclepro.2017.10.182",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "cb2183e4728e1511",
       "engineering_relevance_tags": [
         "commercial maturity"
@@ -60635,7 +60716,7 @@
       "human_review_required": false,
       "internal_id": "cb2183e4728e1511",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "characterizing thermal behaviors of various pavement materials and their thermal impacts on ambient environment",
       "organization": null,
@@ -61314,7 +61395,7 @@
           "https://openalex.org/W4322155151",
           "https://openalex.org/W2747447146"
         ],
-        "relevance_score": 95.294266,
+        "relevance_score": 96.14947,
         "reviewed_by_count": 0,
         "study_designs": [],
         "sustainable_development_goals": [
@@ -62694,7 +62775,7 @@
       ],
       "canonical_url": "https://openalex.org/W116296583",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "cfd39abf48b1fcb0",
       "engineering_relevance_tags": [
         "urban heat mitigation"
@@ -62702,7 +62783,7 @@
       "human_review_required": false,
       "internal_id": "cfd39abf48b1fcb0",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "reducing urban heat islands compendium of strategies cool pavements",
       "organization": null,
@@ -63633,7 +63714,7 @@
           "https://openalex.org/W2084530983",
           "https://openalex.org/W4407222338"
         ],
-        "relevance_score": 101.967125,
+        "relevance_score": 102.19408,
         "reviewed_by_count": 0,
         "study_designs": [],
         "sustainable_development_goals": [
@@ -63729,7 +63810,7 @@
       ],
       "canonical_url": "https://doi.org/10.7855/ijhe.2013.15.1.075",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "d0aaf51f0f760123",
       "engineering_relevance_tags": [
         "surface temperature"
@@ -63737,7 +63818,7 @@
       "human_review_required": false,
       "internal_id": "d0aaf51f0f760123",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "a study of the surface temperature reduction using pipe cooling system in asphalt pavement",
       "organization": null,
@@ -63920,7 +64001,7 @@
             "URL": "http://koreascience.or.kr/journal/view.jsp?kj=HGDRC5&py=2013&vnc=v15n1&sp=75"
           }
         },
-        "score": 22.226318,
+        "score": 22.229387,
         "short-container-title": [
           "Journal of the Korean Society of Road Engineers"
         ],
@@ -65464,7 +65545,7 @@
       ],
       "canonical_url": "https://openalex.org/W986703674",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "d611c423ec45a70b",
       "engineering_relevance_tags": [
         "thermal performance"
@@ -65472,7 +65553,7 @@
       "human_review_required": false,
       "internal_id": "d611c423ec45a70b",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "theoretical and experimental analysis of heat transfer in the layers of road pavement",
       "organization": null,
@@ -66260,7 +66341,7 @@
           "https://openalex.org/W2360547405",
           "https://openalex.org/W836216758"
         ],
-        "relevance_score": 91.91635,
+        "relevance_score": 91.99835,
         "reviewed_by_count": 0,
         "study_designs": [],
         "sustainable_development_goals": [
@@ -66359,7 +66440,7 @@
       ],
       "canonical_url": "https://doi.org/10.1007/978-981-19-9822-5_305",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "d96d5efc1217ce54",
       "engineering_relevance_tags": [
         "field validation",
@@ -66368,7 +66449,7 @@
       "human_review_required": true,
       "internal_id": "d96d5efc1217ce54",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "urban heat island mitigation a field evaluation of a pervious pavement combined with pavement watering",
       "organization": null,
@@ -66788,7 +66869,7 @@
             "URL": "https://link.springer.com/10.1007/978-981-19-9822-5_305"
           }
         },
-        "score": 27.08993,
+        "score": 27.097244,
         "source": "Crossref",
         "title": [
           "Urban Heat Island Mitigation: A Field Evaluation of a Pervious Pavement Combined with Pavement Watering"
@@ -67663,7 +67744,7 @@
       ],
       "canonical_url": "https://doi.org/10.1016/j.uclim.2024.102218",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "dba82b7e7abaa4ab",
       "engineering_relevance_tags": [
         "environmental / climatic conditions"
@@ -67671,7 +67752,7 @@
       "human_review_required": false,
       "internal_id": "dba82b7e7abaa4ab",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "pervious asphalt pavement and concrete wall watering for urban cooling characterization of surface cooling effects at an outdoor test site",
       "organization": null,
@@ -68498,7 +68579,7 @@
             "URL": "https://linkinghub.elsevier.com/retrieve/pii/S2212095524004152"
           }
         },
-        "score": 18.778954,
+        "score": 18.772919,
         "short-container-title": [
           "Urban Climate"
         ],
@@ -70052,7 +70133,7 @@
       ],
       "canonical_url": "https://www.semanticscholar.org/paper/268235ed761c9b149aa2ee5b56967c01961cfa9a",
       "country": null,
-      "discovered_at": "2026-11-24T17:08:58Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "e3d493f388d5ee13",
       "engineering_relevance_tags": [
         "surface temperature",
@@ -70064,7 +70145,7 @@
       "human_review_required": true,
       "internal_id": "e3d493f388d5ee13",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-11-24T17:08:58Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "evaluating the performance of cool pavement in san antonio texas as an urban heat mitigation measure",
       "organization": null,
@@ -70142,7 +70223,7 @@
       "relevance": "Critical",
       "source_confidence": "High for bibliographic discovery; engineering claims require human review",
       "source_name": "Semantic Scholar",
-      "source_url": "https://api.semanticscholar.org/graph/v1/paper/search?query=pavement+temperature+mitigation&limit=5&fields=title%2Curl%2Cabstract%2Cyear%2Cauthors%2Cvenue%2CexternalIds%2CpublicationTypes",
+      "source_url": "https://api.semanticscholar.org/graph/v1/paper/search?query=pavement+urban+heat+mitigation&limit=5&fields=title%2Curl%2Cabstract%2Cyear%2Cauthors%2Cvenue%2CexternalIds%2CpublicationTypes",
       "status": "PREVIOUSLY_SEEN",
       "technology_families": [
         "Embedded Sensors / Monitoring",
@@ -70243,7 +70324,7 @@
       ],
       "canonical_url": "https://www.semanticscholar.org/paper/eb1e93a4268f53ed4fa6473a69a8b975caaf3f41",
       "country": null,
-      "discovered_at": "2026-11-20T15:02:06Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "eac2c14371cc53e8",
       "engineering_relevance_tags": [
         "surface temperature",
@@ -70254,7 +70335,7 @@
       "human_review_required": true,
       "internal_id": "eac2c14371cc53e8",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-11-20T15:02:06Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "enhanced thermal resistance and mechanical performance of methyl methacrylate based pavement coatings for urban heat mitigation",
       "organization": null,
@@ -70331,7 +70412,7 @@
       ],
       "canonical_url": "https://doi.org/10.2208/journalpe.6.29",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "eb9952bb642f8cb4",
       "engineering_relevance_tags": [
         "surface temperature"
@@ -70339,7 +70420,7 @@
       "human_review_required": false,
       "internal_id": "eb9952bb642f8cb4",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "evaluation of a pavement for heat control of road surface temperature",
       "organization": null,
@@ -70466,7 +70547,7 @@
             "URL": "http://www.jstage.jst.go.jp/article/journalpe1996/6/0/6_0_29/_article"
           }
         },
-        "score": 18.264933,
+        "score": 18.26558,
         "short-container-title": [
           "JOURNAL OF PAVEMENT ENGINEERING, JSCE"
         ],
@@ -70506,7 +70587,7 @@
       ],
       "canonical_url": "https://doi.org/10.11113/mjce.v26.15902",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "ecb6950b7a06b813",
       "engineering_relevance_tags": [
         "surface temperature",
@@ -70517,7 +70598,7 @@
       "human_review_required": false,
       "internal_id": "ecb6950b7a06b813",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "physical and chemical characterization of wasted tiles as coating materials for pavement surface temperature reduction",
       "organization": null,
@@ -70741,7 +70822,7 @@
             "URL": "https://journals.utm.my/mjce/article/view/15902"
           }
         },
-        "score": 21.417843,
+        "score": 21.419815,
         "short-container-title": [
           "MJCE"
         ],
@@ -70776,7 +70857,7 @@
       ],
       "canonical_url": "https://doi.org/10.2208/journalip.16.443",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "edae3599c08af4cc",
       "engineering_relevance_tags": [
         "surface temperature"
@@ -70784,7 +70865,7 @@
       "human_review_required": false,
       "internal_id": "edae3599c08af4cc",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "an experimental study about the reduction effect of surface temperature of the porous pavement",
       "organization": null,
@@ -70928,7 +71009,7 @@
             "URL": "http://www.jstage.jst.go.jp/article/journalip1984/16/0/16_0_443/_article"
           }
         },
-        "score": 22.171427,
+        "score": 22.172714,
         "short-container-title": [
           "INFRASTRUCTURE PLANNING REVIEW"
         ],
@@ -70962,7 +71043,7 @@
       ],
       "canonical_url": "https://doi.org/10.1109/i-smac70384.2026.11747603",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "ede2fddc8dee1422",
       "engineering_relevance_tags": [
         "sensor / instrumentation"
@@ -70970,7 +71051,7 @@
       "human_review_required": false,
       "internal_id": "ede2fddc8dee1422",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "ai assisted pavement management system using thermal imaging of flexible pavement",
       "organization": null,
@@ -71347,7 +71428,7 @@
             "URL": "https://ieeexplore.ieee.org/document/11747603/"
           }
         },
-        "score": 21.653809,
+        "score": 21.606667,
         "source": "Crossref",
         "title": [
           "AI Assisted Pavement Management System using Thermal Imaging of Flexible Pavement"
@@ -71380,13 +71461,13 @@
       ],
       "canonical_url": "https://doi.org/10.6135/ijprt.org.tw/2014.7(2).135",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "eec5928d0bc5f278",
       "engineering_relevance_tags": [],
       "human_review_required": false,
       "internal_id": "eec5928d0bc5f278",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "reduction of pavement high temperature with the use of thermal insulation layer and high reflectivity surface",
       "organization": null,
@@ -72293,7 +72374,7 @@
           "https://openalex.org/W2370785750",
           "https://openalex.org/W2336558789"
         ],
-        "relevance_score": 83.95984,
+        "relevance_score": 84.80219,
         "reviewed_by_count": 0,
         "study_designs": [],
         "sustainable_development_goals": [
@@ -72395,7 +72476,7 @@
       ],
       "canonical_url": "https://openalex.org/W3198726694",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "efbab39b35ae334a",
       "engineering_relevance_tags": [
         "surface temperature",
@@ -72404,7 +72485,7 @@
       "human_review_required": true,
       "internal_id": "efbab39b35ae334a",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "aging of the heat blocking pavement s road surface temperature reduction effect and pavement durability",
       "organization": null,
@@ -72768,7 +72849,7 @@
           "https://openalex.org/W603543310",
           "https://openalex.org/W2315971013"
         ],
-        "relevance_score": 91.19087,
+        "relevance_score": 91.55194,
         "reviewed_by_count": 0,
         "study_designs": [],
         "sustainable_development_goals": [
@@ -72859,7 +72940,7 @@
       ],
       "canonical_url": "https://doi.org/10.4028/www.scientific.net/amm.110-116.400",
       "country": null,
-      "discovered_at": "2026-12-06T15:24:19Z",
+      "discovered_at": "2026-12-07T18:44:40Z",
       "duplicate_of": "f4b00fba83b4c973",
       "engineering_relevance_tags": [
         "thermal performance",
@@ -72871,7 +72952,7 @@
       "human_review_required": true,
       "internal_id": "f4b00fba83b4c973",
       "item_type": "Research Paper",
-      "last_seen_at": "2026-12-06T15:24:19Z",
+      "last_seen_at": "2026-12-07T18:44:40Z",
       "location": null,
       "normalized_title": "transient thermal behavior of hot mix asphalt pavement",
       "organization": null,
@@ -73188,7 +73269,7 @@
             "URL": "https://www.scientific.net/AMM.110-116.400"
           }
         },
-        "score": 21.695354,
+        "score": 21.69233,
         "short-container-title": [
           "AMM"
         ],
